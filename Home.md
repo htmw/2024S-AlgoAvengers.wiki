@@ -1,4 +1,3 @@
-![My Husband Pavan is Amazing](https://github.com/Aishu2612/TeamMembers-AA/blob/93be4e25a8c4e3bdfc8bff00691316ae5c11c71f/Aish.jpeg)
 ***
  
 ## ECOSCAN wiki
@@ -15,7 +14,10 @@
 ***
 
 ## Team Members
-![Aishwarya Addala](https://github.com/Aishu2612/TeamMembers-AA/blob/93be4e25a8c4e3bdfc8bff00691316ae5c11c71f/Aish.jpeg)
+<img width="250" alt="image" src="https://github.com/Aishu2612/TeamMembers-AA/blob/93be4e25a8c4e3bdfc8bff00691316ae5c11c71f/Aish.jpeg" test 1>
+<img width="250" alt="image" src="https://github.com/Aishu2612/TeamMembers-AA/blob/93be4e25a8c4e3bdfc8bff00691316ae5c11c71f/Aish.jpeg"> Test 2
+<img width="250" alt="image" src="https://github.com/Aishu2612/TeamMembers-AA/blob/93be4e25a8c4e3bdfc8bff00691316ae5c11c71f/Aish.jpeg"> Test 3
+<img width="250" alt="image" src="https://github.com/Aishu2612/TeamMembers-AA/blob/93be4e25a8c4e3bdfc8bff00691316ae5c11c71f/Aish.jpeg"> Test 4
 
 Uma Maheswari Addala
 UA26809N@pace.edu
