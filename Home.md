@@ -1,4 +1,4 @@
-
+![My Husband Pavan is Amazing](https://github.com/Aishu2612/TeamMembers-AA/blob/93be4e25a8c4e3bdfc8bff00691316ae5c11c71f/Aish.jpeg)
 ***
  
 ## ECOSCAN wiki
@@ -15,7 +15,7 @@
 ***
 
 ## Team Members
-![Aishwarya Addala](Aish.jpeg)
+![Aishwarya Addala](https://github.com/Aishu2612/TeamMembers-AA/blob/93be4e25a8c4e3bdfc8bff00691316ae5c11c71f/Aish.jpeg)
 
 Uma Maheswari Addala
 UA26809N@pace.edu
