@@ -15,4 +15,7 @@
 ***
 
 ## Team Members
-![John Doe](link_to_johns_image)
+![Aishwarya Addala](Aish.jpeg)
+
+Uma Maheswari Addala
+UA26809N@pace.edu
