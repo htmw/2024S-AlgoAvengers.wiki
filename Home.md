@@ -14,10 +14,32 @@
 ***
 
 ## Team Members
-<img width="250" alt="image" src="https://github.com/Aishu2612/TeamMembers-AA/blob/93be4e25a8c4e3bdfc8bff00691316ae5c11c71f/Aish.jpeg" test 1>
-<img width="250" alt="image" src="https://github.com/Aishu2612/TeamMembers-AA/blob/93be4e25a8c4e3bdfc8bff00691316ae5c11c71f/Aish.jpeg"> Test 2
-<img width="250" alt="image" src="https://github.com/Aishu2612/TeamMembers-AA/blob/93be4e25a8c4e3bdfc8bff00691316ae5c11c71f/Aish.jpeg"> Test 3
-<img width="250" alt="image" src="https://github.com/Aishu2612/TeamMembers-AA/blob/93be4e25a8c4e3bdfc8bff00691316ae5c11c71f/Aish.jpeg"> Test 4
 
-Uma Maheswari Addala
-UA26809N@pace.edu
+
+***
+## Project Design
+
+***
+ ## Market Analysis
+Market Potential: The global agricultural technology market is growing rapidly, with a specific demand for solutions addressing crop diseases. The plant disease detection market is expected to witness substantial growth due to increasing awareness of the impact of diseases on crop yields.
+
+Competitive Landscape: Limited competitors with similar offerings, providing an opportunity for differentiation and market capture.
+
+Regulatory Environment: Compliance with agricultural and environmental regulations will be crucial. Collaboration with agricultural research institutions and government bodies is essential for validation and regulatory approvals.
+
+***
+
+
+## Language and Tools
+
+<img width="678" alt="image" src="https://github.com/htmw/2024S-AlgoAvengers/assets/94443763/0441c98e-97d7-46c2-8c43-78692d117716">
+
+
+***
+## CS691 - Spring 2024 Deliverables
+
+## Deliverable-1
+
+## Retrospectives
+
+## Team working Agreement
