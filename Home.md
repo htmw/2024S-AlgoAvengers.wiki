@@ -46,7 +46,7 @@ Regulatory Environment: Compliance with agricultural and environmental regulatio
 ## CS691 - Spring 2024 Deliverables
 
 ## Deliverable-1
-[1. Watch Deliverable 1 Presentation Video](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Video/Presentation%20Video%20Link)
+[1. Watch Deliverable 1 Presentation Video](https://youtu.be/lAF9GYzJ0Pg?si=BWgnUk9t1vVCeqbM)
 
 ## Retrospectives
 [1. Retrospective for Sprint 01](https://github.com/Aishu2612/Deliverables1/blob/main/Retrospective%20pdf.pdf)
