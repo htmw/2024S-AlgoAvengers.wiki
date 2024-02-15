@@ -18,8 +18,8 @@
 <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Rudra.jpeg" alt="Rudra Chobe" width="200"></figure>
 <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Omkar.jpeg" alt="Omkar Gurav" width="200" >     
 <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Shriya.jpeg" alt="Shriya Haral" width="200">
-<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/WRitika.jpeg" alt="Ritika Chougala" width="200" > <br>
- <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/WhatsApp%20Image%202024-02-13%20at%2019.53.16.jpeg" alt="Lokesh Anchuri" width="200" height="300">     
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Ritika.jpeg" alt="Ritika Chougala" width="200" > <br>
+ <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Lokesh.jpeg" alt="Lokesh Anchuri" width="200" height="300">     
 <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Niyati.jpeg" alt="Niyati Ghagada" width="200" height="300">   
 <img src="https://github.com/Aishu2612/TeamMembers-AA/blob/main/Aish.jpeg" alt="Uma Maheswari Addala" width="200" height="300">   
 <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/WhatsApp%20Image%202024-02-13%20at%2022.15.56.jpeg" alt="Mukesh Suddala" width="200" height="300">
