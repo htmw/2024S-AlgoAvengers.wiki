@@ -55,8 +55,8 @@ Regulatory Environment: Compliance with agricultural and environmental regulatio
 [Team Working Agreement as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Team_Agreement_final.pdf) | [Team Working Agreement as Word Document](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Team_Agreement_final.docx)
 
 ***
-## **Additional Project Artifacts**
-## Product Personas
-[Persona 1](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Personas/Personas%201.pdf)
-[Persona 2](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Personas/Personas%202.pdf)
+
+## **Product Personas**
+[Persona 1](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Personas/Personas%201.pdf) <br>
+[Persona 2](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Personas/Personas%202.pdf) <br>
 [Persona 3](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Personas/Personas%203.pdf)
