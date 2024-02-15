@@ -22,7 +22,7 @@
  <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Lokesh.jpeg" alt="Lokesh Anchuri" width="200" height="300">     
 <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Niyati.jpeg" alt="Niyati Ghagada" width="200" height="300">   
 <img src="https://github.com/Aishu2612/TeamMembers-AA/blob/main/Aish.jpeg" alt="Uma Maheswari Addala" width="200" height="300">   
-<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/WhatsApp%20Image%202024-02-13%20at%2022.15.56.jpeg" alt="Mukesh Suddala" width="200" height="300">
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Mukesh.jpeg" alt="Mukesh Suddala" width="200" height="300">
 
 ***
 ## Project Design
