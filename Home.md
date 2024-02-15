@@ -14,7 +14,7 @@
 ***
 
 ## Team Members
-<figure><img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/WhatsApp%20Image%202024-02-13%20at%2019.55.21.jpeg" alt="Rudra Chobe" width="200"><figcaption>Rudra Chobe</figcaption></figure>     
+|<figure><img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/WhatsApp%20Image%202024-02-13%20at%2019.55.21.jpeg" alt="Rudra Chobe" width="200"><figcaption>Rudra Chobe</figcaption></figure>     |
 <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/WhatsApp%20Image%202024-02-14%20at%2019.25.28.jpeg" alt="Omkar Gurav" width="200" >     
 <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/WhatsApp%20Image%202024-02-14%20at%2019.23.11.jpeg" alt="Shriya Haral" width="200">
 <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/WhatsApp%20Image%202024-02-13%20at%2019.55.41.jpeg" alt="Ritika Chougala" width="200" > <br>
