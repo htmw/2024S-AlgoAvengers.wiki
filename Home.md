@@ -25,7 +25,6 @@
 <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Mukesh.jpeg" alt="Mukesh Suddala" width="200" height="300">
 
 ***
-## Project Design
 
 ***
  ## Market Analysis
