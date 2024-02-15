@@ -14,22 +14,7 @@
 ***
 
 ## Team Members
-<div class="image-row">
-  <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/WhatsApp%20Image%202024-02-13%20at%2019.55.21.jpeg" alt="Rudra Chobe" width="300" height="400">
-  <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/WhatsApp%20Image%202024-02-14%20at%2019.25.28.jpeg" alt="Omkar Gurav" width="300" height="400">
-  <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/WhatsApp%20Image%202024-02-14%20at%2019.23.11.jpeg" alt="Shriya Haral" width="300" height="400">
-</div>
-
-<div class="image-row">
-  <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/WhatsApp%20Image%202024-02-13%20at%2019.55.41.jpeg" alt="Ritika Chougala" width="300" height="400">
-  <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/WhatsApp%20Image%202024-02-13%20at%2019.53.16.jpeg" alt="Lokesh Anchuri" width="300" height="400">
-  <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/WhatsApp%20Image%202024-02-13%20at%2020.31.18.jpeg" alt="Niyati Ghagada" width="300" height="400">
-</div>
-
-<div class="image-row">
-  <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/WhatsApp%20Image%202024-02-13%20at%2020.09.07.jpeg" alt="Uma Maheswari Addala" width="300" height="400">
-  <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/WhatsApp%20Image%202024-02-13%20at%2022.15.56.jpeg" alt="Mukesh Suddala" width="300" height="400">
-</div>
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/WhatsApp%20Image%202024-02-13%20at%2019.55.21.jpeg" alt="Rudra Chobe" width="300" height="400">     <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/WhatsApp%20Image%202024-02-14%20at%2019.25.28.jpeg" alt="Omkar Gurav" width="300" height="400">.     <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/WhatsApp%20Image%202024-02-14%20at%2019.23.11.jpeg" alt="Shriya Haral" width="300" height="400"><img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/WhatsApp%20Image%202024-02-13%20at%2019.55.41.jpeg" alt="Ritika Chougala" width="300" height="400">  <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/WhatsApp%20Image%202024-02-13%20at%2019.53.16.jpeg" alt="Lokesh Anchuri" width="300" height="400">     <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/WhatsApp%20Image%202024-02-13%20at%2020.31.18.jpeg" alt="Niyati Ghagada" width="300" height="400">   <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/WhatsApp%20Image%202024-02-13%20at%2020.09.07.jpeg" alt="Uma Maheswari Addala" width="300" height="400">   <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/WhatsApp%20Image%202024-02-13%20at%2022.15.56.jpeg" alt="Mukesh Suddala" width="300" height="400">
 
 ***
 ## Project Design
