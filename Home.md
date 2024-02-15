@@ -47,9 +47,9 @@ Regulatory Environment: Compliance with agricultural and environmental regulatio
 ## CS691 - Spring 2024 Deliverables
 
 ## Deliverable-1
-[1. Deliverable 1 presentation video](https://www.youtube.com/watch?v=lAF9GYzJ0Pg) <br>  
-    [1a. Deliverable 1 Presentation slides as power point](https://github.com/Aishu2612/Deliverables1/blob/main/Deliverable1%20(2).pptx)<br>  
-    [1b. Deliverable 1 as pdf](https://github.com/Aishu2612/Deliverables1/blob/main/Deliverable1.pdf)
+[1. Deliverable-1 presentation video](https://www.youtube.com/watch?v=lAF9GYzJ0Pg)|[Download Power Point Presentation mp4](https://github.com/Aishu2612/Deliverables1/blob/main/ECOSCAN%20-%20Plant%20Disease%20Detection%20System%20_%20Team_%20AlgoAvengers%20_%20Deliverable%201%20Capstone%20Project%20-%20compressed.mp4) <br>  
+    [1a. Deliverable-1 Presentation slides as power point](https://github.com/Aishu2612/Deliverables1/blob/main/Deliverable1%20(2).pptx)<br>  
+    [1b. Deliverable-1 as pdf](https://github.com/Aishu2612/Deliverables1/blob/main/Deliverable1.pdf)
 ## Retrospectives
 [1. Retrospective for Sprint 01](https://github.com/Aishu2612/Deliverables1/blob/main/Retrospective%20pdf.pdf)
 ## Team working Agreement
