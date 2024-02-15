@@ -14,15 +14,39 @@
 ***
 
 ## Team Members
-<figure>
-<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Rudra.jpeg" alt="Rudra Chobe" width="200"></figure>
-<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Omkar.jpeg" alt="Omkar Gurav" width="200" >     
-<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Shriya.jpeg" alt="Shriya Haral" width="200">
-<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Ritika.jpeg" alt="Ritika Chougala" width="200" > <br>
- <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Lokesh.jpeg" alt="Lokesh Anchuri" width="200" height="300">     
-<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/NiyatiG.jpeg" alt="Niyati Ghagada" width="200" height="300">   
-<img src="https://github.com/Aishu2612/TeamMembers-AA/blob/main/Aish.jpeg" alt="Uma Maheswari Addala" width="200" height="300">   
-<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Mukesh.jpeg" alt="Mukesh Suddala" width="200" height="300">
+
+<table border="0" cellspacing="0" cellpadding="0" role="table">
+  <tbody><tr>
+    <td align="center" valign="center">
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Rudra.jpeg" width="200">
+<br>Rudra Chobe<br><br>Scrum Master / Developer<br>
+</td> 
+    <td align="center" valign="center">
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Omkar.jpeg" width="200"><br>Omkar Gurav<br><br>Team Leader<br>
+</td>
+    <td align="center" valign="center">
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Shriya.jpeg" width="200"><br>Shriya Haral<br><br> Developer <br>
+</td>
+    <td align="center" valign="center">
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Ritika.jpeg" width="200"><br>Ritika Chougala<br><br> Developer <br>
+</td>
+  </tr>
+  <tr>
+    <td align="center" valign="center">
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Lokesh.jpeg" width="200"><br>Lokeshwar Anchuri<br><br> Developer <br>
+</td>
+    <td align="center" valign="center">
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/NiyatiG.jpeg" width="200"><br>Niyati Ghagada<br><br> Developer <br>
+</td>
+    <td align="center" valign="center">
+<img src="https://github.com/Aishu2612/TeamMembers-AA/blob/main/Aish.jpeg" width="200"><br>Uma Maheshwari Addala <br><br> Developer | Tester<br>
+</td>
+    <td align="center" valign="center">
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Mukesh.jpeg" width="200"><br> Mukesh Suddala <br><br>Developer | Quality Assurance <br>
+</td> 
+  </tr>
+</tbody></table>
+
 
 ***
 
