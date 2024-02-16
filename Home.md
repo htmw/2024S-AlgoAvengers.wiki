@@ -22,7 +22,7 @@
 <br>Rudra Chobe<br><br>Scrum Master / Developer<br>
 </td> 
     <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Omkar.jpeg" width="200"><br>Omkar Gurav<br><br>Developer<br>
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/OmkarG.JPG" width="200"><br>Omkar Gurav<br><br>Developer<br>
 </td>
     <td align="center" valign="center">
 <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Shriya.jpeg" width="200"><br>Shriya Haral<br><br> Developer <br>
