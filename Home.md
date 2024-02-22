@@ -1,6 +1,6 @@
 ***
  
-## ECOSCAN wiki
+# ECOSCAN wiki
 
 <img width="450" alt="image" src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Logo.jpeg">
 
@@ -8,12 +8,12 @@
 ***
 
 
-## Project Description
+# Project Description
  
 "Eco Scan" is a pioneering project leveraging Convolutional Neural Networks (CNN) and image processing techniques for rapid and accurate plant disease detection. Using high-resolution images of plants, the system employs advanced CNN algorithms to analyze and identify potential diseases swiftly. The project's primary objective is to provide a user-friendly interface for farmers, allowing them to upload crop images and receive real-time analysis, enabling early disease detection and informed decision-making. By integrating state-of-the-art technology into agriculture, Eco Scan aims to optimize crop health monitoring, minimize losses, and promote sustainable farming practices.
 ***
 
-## Team Members
+# Team Members
 
 <table border="0" cellspacing="0" cellpadding="0" role="table">
   <tbody><tr>
@@ -51,7 +51,7 @@
 ***
 
 ***
- ## Market Analysis
+ # Market Analysis
 Market Potential: The global agricultural technology market is growing rapidly, with a specific demand for solutions addressing crop diseases. The plant disease detection market is expected to witness substantial growth due to increasing awareness of the impact of diseases on crop yields.
 
 Competitive Landscape: Limited competitors with similar offerings, providing an opportunity for differentiation and market capture.
@@ -61,15 +61,15 @@ Regulatory Environment: Compliance with agricultural and environmental regulatio
 ***
 
 
-## Language and Tools
+# Language and Tools
 
 <img width="678" alt="image" src="https://github.com/htmw/2024S-AlgoAvengers/assets/94443763/0441c98e-97d7-46c2-8c43-78692d117716">
 
 
 ***
-## CS691 - Spring 2024 Deliverables
+# CS691 - Spring 2024 Deliverables
 
-## Deliverable-1
+### Sprint-1
 [1. Deliverable-1 presentation video](https://www.youtube.com/watch?v=lAF9GYzJ0Pg) | [Click here to download mp4 file](https://github.com/Aishu2612/Deliverables1/blob/main/ECOSCAN%20-%20Plant%20Disease%20Detection%20System%20_%20Team_%20AlgoAvengers%20_%20Deliverable%201%20Capstone%20Project%20-%20compressed.mp4) <br>  
     [1a. Deliverable-1 Presentation slides as power point](https://github.com/Aishu2612/Deliverables1/blob/main/Deliverable1%20(2).pptx)<br>  
     [1b. Deliverable-1 as pdf](https://github.com/Aishu2612/Deliverables1/blob/main/Deliverable1.pdf)
