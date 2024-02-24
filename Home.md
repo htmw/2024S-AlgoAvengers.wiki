@@ -73,7 +73,7 @@ Regulatory Environment: Compliance with agricultural and environmental regulatio
     [1a. Deliverable-1 Presentation slides as power point](https://github.com/Aishu2612/Deliverables1/blob/main/Deliverable1%20(2).pptx)<br>  
     [1b. Deliverable-1 as pdf](https://github.com/Aishu2612/Deliverables1/blob/main/Deliverable1.pdf)
 ## Retrospectives
-[1. Retrospective for Sprint 01](https://github.com/Aishu2612/Deliverables1/blob/main/Retrospective%20pdf.pdf)
+[1. Retrospective youtube Video Sprint 01](https://youtu.be/HP8TA83ikds)
 ## Team working Agreement
 [Team Working Agreement as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Team_Agreement_final.pdf) | [Team Working Agreement as Word Document](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Team_Agreement_final.docx)
 
