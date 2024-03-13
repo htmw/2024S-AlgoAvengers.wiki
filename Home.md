@@ -85,7 +85,7 @@ Regulatory Environment: Compliance with agricultural and environmental regulatio
 [1. Watch Deliverable 1 presentation video]() | [Click here to download mp4 file]()
 <br />2a. [View Deliverable 2 Presentation Slides as PDF]()
 <br />2b. [View Deliverable 2 Presentation slides as power point]()
-<br />2c. [Watch Demo 1]() | [Click here to download mp4 file]()
+<br />2c. [Watch Demo 1](https://youtu.be/pYoDGH3Zs54?si=kTdunMSsLytsE-a0) | [Click here to download mp4 file]()
 
 
 ## Retrospectives
