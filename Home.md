@@ -98,6 +98,12 @@ Regulatory Environment: Compliance with agricultural and environmental regulatio
 ***
 ## Additional Project Artifacts
 
+### **Diagrams**
+[Conceptual Diagram](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Conceptual%20diagram.jpg) <br>
+[Sequence Diagram](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Sequence%20diagram.jpg) <br>
+[Burndown Chart](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Burn%20Down%20chart%20for%20Sprint%202.jpg) <br>
+
+
 ### **Product Personas**
 [Persona 1](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Personas/Personas%201.pdf) <br>
 [Persona 2](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Personas/Personas%202.pdf) <br>
