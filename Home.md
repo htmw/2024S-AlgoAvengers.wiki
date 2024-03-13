@@ -67,8 +67,6 @@ Regulatory Environment: Compliance with agricultural and environmental regulatio
     <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg" width="90"><br />HTML</td>
     <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original-wordmark.svg"   width="90"><br />CSS</td>
     <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="90"><br />JavaScript</td>
-    <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" width="90"><br />React</td>
-  </tr>
     <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg"  width="90"><br />Python</td>
   </tr>
 </table>
