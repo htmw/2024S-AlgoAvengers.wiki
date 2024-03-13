@@ -82,7 +82,7 @@ Regulatory Environment: Compliance with agricultural and environmental regulatio
 <br />1b. [Deliverable 1 as pdf](https://github.com/Aishu2612/Deliverables1/blob/main/Deliverable1.pdf)
 
 ### Sprint-2
-[2. Watch Deliverable 2 Presentation Video]() | [Click here to download mp4 file] ()
+[1. Watch Deliverable 1 presentation video]() | [Click here to download mp4 file]()
 <br />2a. [View Deliverable 2 Presentation Slides as PDF]()
 <br />2b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Demo 1]() | [Click here to download mp4 file]()
