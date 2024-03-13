@@ -62,7 +62,15 @@ Regulatory Environment: Compliance with agricultural and environmental regulatio
 
 # Language and Tools
 
-<img width="678" alt="image" src="https://github.com/htmw/2024S-AlgoAvengers/assets/94443763/0441c98e-97d7-46c2-8c43-78692d117716">
+<table style="width:20%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg" width="90"><br />HTML</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />CSS</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />JavaScript</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />React</td>
+  </tr>
+
+</table>
 
 
 ***
