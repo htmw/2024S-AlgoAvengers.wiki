@@ -102,5 +102,5 @@ Regulatory Environment: Compliance with agricultural and environmental regulatio
 
 ### User Stories
 
-[View User Stories Spreadsheet as PDF]() | <a id="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/User%20stories.xlsx" href="">Download User Stories as Excel Workbook</a>
+[View User Stories Spreadsheet as PDF]() | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/User%20stories.xlsx)
 
