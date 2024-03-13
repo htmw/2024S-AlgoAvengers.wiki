@@ -140,5 +140,5 @@ Regulatory Environment: Compliance with agricultural and environmental regulatio
 [View Acceptance Criteria as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/acceptance_criteria.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/acceptance_criteria.xlsx)
 
 ### Application Test Cases
- [Test Cases as pdf](https://github.com/Aishu2612/Deliverables1/blob/main/Deliverable1.pdf) | [Download Application Test Cases as Excel Workbook]()
+ [Test Cases as pdf](https://github.com/Aishu2612/Sprint2/blob/main/Test%20Cases.pdf) | [Download Application Test Cases as Excel Workbook]()
 
