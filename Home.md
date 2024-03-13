@@ -60,7 +60,7 @@ Regulatory Environment: Compliance with agricultural and environmental regulatio
 ***
 
 
-# Language and Tools
+# Languages
 
 <table style="width:20%" border="0" cellspacing="0" cellpadding="0">
   <tr>
@@ -69,9 +69,9 @@ Regulatory Environment: Compliance with agricultural and environmental regulatio
     <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="90"><br />JavaScript</td>
     <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" width="90"><br />React</td>
   </tr>
-
 </table>
-# Language and Tools
+
+# Frameworks
 
 <table style="width:20%" border="0" cellspacing="0" cellpadding="0">
   <tr>
