@@ -80,6 +80,14 @@ Regulatory Environment: Compliance with agricultural and environmental regulatio
 [1. Deliverable-1 presentation video](https://www.youtube.com/watch?v=lAF9GYzJ0Pg) | [Click here to download mp4 file](https://github.com/Aishu2612/Deliverables1/blob/main/ECOSCAN%20-%20Plant%20Disease%20Detection%20System%20_%20Team_%20AlgoAvengers%20_%20Deliverable%201%20Capstone%20Project%20-%20compressed.mp4) <br>  
     [1a. Deliverable-1 Presentation slides as power point](https://github.com/Aishu2612/Deliverables1/blob/main/Deliverable1%20(2).pptx)<br>  
     [1b. Deliverable-1 as pdf](https://github.com/Aishu2612/Deliverables1/blob/main/Deliverable1.pdf)
+
+### Sprint-2
+[Watch Deliverable 2 Presentation Video]() 
+<br />2a. [View Deliverable 2 Presentation Slides as PDF]()
+<br />2b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />2c. [Watch Demo 1]()
+
+
 ## Retrospectives
 [1. Retrospective youtube Video Sprint 01](https://youtu.be/HP8TA83ikds)
 ## Team working Agreement
@@ -91,3 +99,8 @@ Regulatory Environment: Compliance with agricultural and environmental regulatio
 [Persona 1](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Personas/Personas%201.pdf) <br>
 [Persona 2](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Personas/Personas%202.pdf) <br>
 [Persona 3](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Personas/Personas%203.pdf)
+
+### User Stories
+
+[View User Stories Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories as Excel Workbook</a>
+
