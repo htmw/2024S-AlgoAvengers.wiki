@@ -84,12 +84,14 @@ Regulatory Environment: Compliance with agricultural and environmental regulatio
 ### Sprint-2
 [1. Watch Deliverable 1 presentation video]() | [Click here to download mp4 file]()
 <br />2a. [View Deliverable 2 Presentation Slides as PDF]()
-<br />2b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />2b. [View Deliverable 2 Presentation slides as power point]()
 <br />2c. [Watch Demo 1]() | [Click here to download mp4 file]()
 
 
 ## Retrospectives
 [1. Retrospective youtube Video Sprint 01](https://youtu.be/HP8TA83ikds)
+[2. Retrospective youtube Video Sprint 02]()
+
 ## Team working Agreement
 [Team Working Agreement as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Team_Agreement_final.pdf) | [Team Working Agreement as Word Document](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Team_Agreement_final.docx)
 
