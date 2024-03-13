@@ -60,7 +60,7 @@ Regulatory Environment: Compliance with agricultural and environmental regulatio
 ***
 
 
-# Languages
+# Languages and Frameworks
 
 <table style="width:20%" border="0" cellspacing="0" cellpadding="0">
   <tr>
@@ -68,6 +68,8 @@ Regulatory Environment: Compliance with agricultural and environmental regulatio
     <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original-wordmark.svg"   width="90"><br />CSS</td>
     <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="90"><br />JavaScript</td>
     <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg"  width="90"><br />Python</td>
+    <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain-wordmark.svg"
+width="90"><br />Django</td>
   </tr>
 </table>
 
