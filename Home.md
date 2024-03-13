@@ -2,7 +2,7 @@
  
 # ECOSCAN wiki
 
-<img width="450" alt="image" src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Logo.jpeg">
+<img width="450" alt="image" src="Photos/EcoScan Photo.png">
 
 
 ***
