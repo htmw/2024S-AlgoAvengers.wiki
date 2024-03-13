@@ -2,7 +2,7 @@
  
 # ECOSCAN wiki
 
-<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/EcoScan%20Photo.png" width="450" height="200">
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/EcoScan%20Photo.png" width="500" height="200">
 
 
 ***
