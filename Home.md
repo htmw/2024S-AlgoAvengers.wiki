@@ -90,7 +90,7 @@ Regulatory Environment: Compliance with agricultural and environmental regulatio
 
 ## Retrospectives
 [1. Retrospective youtube Video Sprint 01](https://youtu.be/HP8TA83ikds)
-<br />[2. Retrospective youtube Video Sprint 02]()
+<br />[2. Retrospective youtube Video Sprint 02](https://youtu.be/T3jQbs4CT5g?si=WecHiAYzww_JjCO6)
 
 ## Team working Agreement
 [Team Working Agreement as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Team_Agreement_final.pdf) | [Team Working Agreement as Word Document](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Team_Agreement_final.docx)
