@@ -92,6 +92,8 @@ width="90"><br />TensorFlow</td>
 
 <table style="width:20%" border="0" cellspacing="0" cellpadding="0">
   <tr>
+    <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" 
+width="90"><br />Figma</td>
     <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original-wordmark.svg"   width="90"><br />GitHub</td>
     <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original-wordmark.svg" 
 width="90"><br />JIRA</td>
