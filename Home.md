@@ -70,6 +70,8 @@ Regulatory Environment: Compliance with agricultural and environmental regulatio
     <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg"  width="90"><br />Python</td>
     <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain-wordmark.svg"
 width="90"><br />Django</td>
+    <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original-wordmark.svg" 
+width="90"><br />Visual Studio Code</td>
   </tr>
 </table>
 
