@@ -129,7 +129,7 @@ width="90"><br />Git</td>
 ***
 ## **Diagrams**
 [Conceptual Diagram](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Conceptual%20diagram.jpg) <br>
-[Sequence Diagram](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Sequence%20diagram.jpg) <br>
+[Sequence Diagram](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/EcoScan%20Sequence%20diagram.png) <br>
 
 ### **Burn Down Chart**
 [Burndown Chart](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Burn%20Down%20chart%20for%20Sprint%202.jpg) <br>
