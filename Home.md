@@ -114,8 +114,8 @@ width="90"><br />Git</td>
 
 ### Sprint-2
 [2. Watch Deliverable 2 presentation video](https://youtu.be/NVx1GrgXhu0) | [Click here to download mp4 file](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%202/Sprint%202%20Presentation.mp4)
-<br />2a. [View Deliverable 2 Presentation Slides as PDF]()
-<br />2b. [View Deliverable 2 Presentation slides as power point]()
+<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/EcoScan_Sprint_2%20_PPT.pdf)
+<br />2b. [View Deliverable 2 Presentation slides as power point](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/EcoScan_Sprint_2%20_PPT.pptx)
 <br />2c. [Watch Demo 1](https://youtu.be/pYoDGH3Zs54?si=kTdunMSsLytsE-a0) | [Click here to download mp4 file](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%202/Demo%20Sprint%202%20Team%20AlgoAvengers.mp4)
 
 
