@@ -147,5 +147,5 @@ width="90"><br />Git</td>
 [View Acceptance Criteria as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/acceptance_criteria.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/acceptance_criteria.xlsx)
 
 ### Application Test Cases
- [Test Cases as pdf](https://github.com/Aishu2612/Sprint2/blob/main/Test%20Cases.pdf) | [Download Application Test Cases as Excel Workbook](https://github.com/Aishu2612/Sprint2/blob/main/Test%20Cases%20for%20ECOSCAN.xlsx)
+ [Test Cases as pdf](https://github.com/Aishu2612/Sprint2/blob/main/Test%20Cases.pdf) | [Download Application Test Cases as Excel Workbook](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/Test%20Cases%20for%20ECOSCAN%20(2).xlsx)
 
