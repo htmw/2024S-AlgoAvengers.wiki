@@ -60,7 +60,7 @@ Regulatory Environment: Compliance with agricultural and environmental regulatio
 ***
 
 
-# Languages and Frameworks
+## Languages and Frameworks
 
 <table style="width:20%" border="0" cellspacing="0" cellpadding="0">
   <tr>
@@ -73,7 +73,7 @@ width="90"><br />Django</td>
   </tr>
 </table>
 
-# AI/ML Dependencies
+## AI/ML Dependencies
 
 <table style="width:20%" border="0" cellspacing="0" cellpadding="0">
   <tr>
@@ -88,7 +88,7 @@ width="90"><br />TensorFlow</td>
   </tr>
 </table>
 
-# Tools
+## Tools
 
 <table style="width:20%" border="0" cellspacing="0" cellpadding="0">
   <tr>
