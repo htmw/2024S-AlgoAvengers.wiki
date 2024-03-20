@@ -138,9 +138,9 @@ width="90"><br />Git</td>
 ## Additional Project Artifacts
 
 ### **Product Personas**
-[Persona 1](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Personas/Personas%201.pdf) <br>
-[Persona 2](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Personas/Personas%202.pdf) <br>
-[Persona 3](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Personas/Personas%203.pdf)
+[Persona 1](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Personas%201.pdf) <br>
+[Persona 2](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Personas%202.pdf) <br>
+[Persona 3](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Personas%203.pdf)
 
 ### User Stories
 
