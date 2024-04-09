@@ -127,6 +127,13 @@ width="90"><br />Git</td>
 <br />2c. [Watch Demo 1](https://youtu.be/pYoDGH3Zs54?si=kTdunMSsLytsE-a0) | [Click here to download mp4 file](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%202/Demo%20Sprint%202%20Team%20AlgoAvengers.mp4)
 <br />2d. [Source Code for FrontEnd](https://github.com/htmw/2024S-AlgoAvengers/tree/main/ECOSCAN)
 
+### Sprint-3
+[3. Watch Deliverable 3 presentation video]( ) | [Click here to download mp4 file]( )
+<br />2a. [View Deliverable 3 Presentation Slides as PDF]( )
+<br />2b. [View Deliverable 3 Presentation slides as power point]( )
+<br />2c. [Watch Demo 1]( ) | [Click here to download mp4 file]( )
+<br />2d. [Source Code for FrontEnd](https://github.com/htmw/2024S-AlgoAvengers/tree/main/ECOSCAN)
+
 
 ## Retrospectives
 [1. Retrospective youtube Video Sprint 01](https://youtu.be/HP8TA83ikds)
