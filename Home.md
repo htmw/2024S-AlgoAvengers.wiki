@@ -188,5 +188,5 @@ Sprint 3
 [View Acceptance Criteria as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/acceptance_criteria.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/acceptance_criteria.xlsx)
 
 ### Application Test Cases
- [Test Cases as pdf](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/Test%20Cases%20(2).pdf) | [Download Application Test Cases as Excel Workbook](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/Test%20Cases%20for%20ECOSCAN%20(2).xlsx)
+ [Test Cases as pdf](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/Test%20Cases%20Sprint3.pdf) | [Download Application Test Cases as Excel Workbook](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/Test%20Cases%20for%20ECOSCAN%20(2).xlsx)
 
