@@ -171,8 +171,13 @@ width="90"><br />Git</td>
 [Persona 3](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%201/Personas%203.pdf)
 
 ### User Stories
+Sprint 2
 
 [View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/user%20stories.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/User%20stories.xlsx)
+
+Sprint 3
+
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/User%20stories.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/User%20stories.xlsx)
 
 ### Acceptance Criteria
 [View Acceptance Criteria as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/acceptance_criteria.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/acceptance_criteria.xlsx)
