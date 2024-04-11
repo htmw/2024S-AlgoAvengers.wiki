@@ -11,6 +11,9 @@
 # Project Description
  
 "Eco Scan" is a pioneering project leveraging Convolutional Neural Networks (CNN) and image processing techniques for rapid and accurate plant disease detection. Using high-resolution images of plants, the system employs advanced CNN algorithms to analyze and identify potential diseases swiftly. The project's primary objective is to provide a user-friendly interface for farmers, allowing them to upload crop images and receive real-time analysis, enabling early disease detection and informed decision-making. By integrating state-of-the-art technology into agriculture, Eco Scan aims to optimize crop health monitoring, minimize losses, and promote sustainable farming practices.
+
+[1.View as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/Project%20Description%20EcoScan.pdf) | [2.View as Word Document](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/Project%20Description%20EcoScan.docx)
+
 ***
 
 # Team Members
