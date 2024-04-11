@@ -140,8 +140,8 @@ width="90"><br />Git</td>
 
 ### Sprint-3
 [3. Watch Deliverable 3 presentation video](https://youtu.be/LhEzNYMa-WI?si=69N8GGIyzEAMUZL0 ) | [Click here to download mp4 file]( )
-<br />3a. [View Deliverable 3 Presentation Slides as PDF]( )
-<br />3b. [View Deliverable 3 Presentation slides as power point]( )
+<br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%203/EcoScan_Sprint_3%20PPT.pdf)
+<br />3b. [View Deliverable 3 Presentation slides as power point](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%203/EcoScan_Sprint_3.pptx)
 <br />3c. [Watch Demo 1]( ) | [Click here to download mp4 file]( )
 <br />3d. [Source Code for FrontEnd](https://github.com/htmw/2024S-AlgoAvengers/tree/main/ECOSCAN) 
 <br />3e. [Source code for Backend]()
@@ -150,7 +150,7 @@ width="90"><br />Git</td>
 ## Retrospectives
 [1. Retrospective youtube Video Sprint 01](https://youtu.be/HP8TA83ikds)
 <br />[2. Retrospective youtube Video Sprint 02](https://youtu.be/T3jQbs4CT5g?si=WecHiAYzww_JjCO6) | [Click here to download mp4 file](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%202/Retrospective%20Sprint%202%20Team%20AlgoAvengers.mp4) <br />
-[3. Retrospective youtube Video Sprint 03](https://youtu.be/TG26q6Aq0Co?si=sg7SSwon3hskAiEZ) | [Click here to download mp4 file]( )
+[3. Retrospective youtube Video Sprint 03](https://youtu.be/TG26q6Aq0Co?si=sg7SSwon3hskAiEZ) | [Click here to download mp4 file](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%203/Retrospective%20Sprint%203%20EcoScan.mp4)<br />
 
 
 ## Team working Agreement
