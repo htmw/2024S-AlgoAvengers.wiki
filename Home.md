@@ -191,6 +191,7 @@ Sprint 2
 
 Sprint 3
 
+[View Acceptance Criteria as PDF] 
 
 
 ### Application Test Cases
