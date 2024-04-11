@@ -160,9 +160,13 @@ width="90"><br />Git</td>
 ## **Diagrams**
 [Conceptual Diagram](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Conceptual%20diagram.jpg) <br>
 [Sequence Diagram](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/EcoScan%20Sequence%20diagram.png) <br>
+[ERD Diagram](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/ERD_EcoScan.png) <br>
+[State Diagram](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/State_diagram_EcoScan.pn) <br>
+[Class Diagram](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Class_Diagram_EcoScan.png) 
 
 ### **Burn Down Chart**
-[Burndown Chart](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Burn%20Down%20chart%20for%20Sprint%202.jpg) <br>
+[Burndown Chart for Sprint2](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Burn%20Down%20chart%20for%20Sprint%202.jpg) <br>
+[Burndown Chart for Sprint3](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Burndown_Sprint3.jpg)
 
 ## Additional Project Artifacts
 
