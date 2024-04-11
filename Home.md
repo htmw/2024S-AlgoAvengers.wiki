@@ -113,6 +113,10 @@ width="90"><br />Git</td>
 </table>
 
 ***
+
+###Technical Paper 
+[1. View Technical Paper as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Technical%20Paper/Leaf_Disease_Detection_System_Using_Convolutional_Neural_Networks_and_Image_Processing.pdf)
+[2. View Technical Paper as Word Document](
 # CS691 - Spring 2024 Deliverables
 ## Presentation (Sprint Reviews)
 ### Sprint-1
