@@ -139,7 +139,7 @@ width="90"><br />Git</td>
 <br />2d. [Source Code for FrontEnd](https://github.com/htmw/2024S-AlgoAvengers/tree/main/ECOSCAN)
 
 ### Sprint-3
-[3. Watch Deliverable 3 presentation video]( ) | [Click here to download mp4 file]( )
+[3. Watch Deliverable 3 presentation video](https://youtu.be/LhEzNYMa-WI?si=69N8GGIyzEAMUZL0 ) | [Click here to download mp4 file]( )
 <br />3a. [View Deliverable 3 Presentation Slides as PDF]( )
 <br />3b. [View Deliverable 3 Presentation slides as power point]( )
 <br />3c. [Watch Demo 1]( ) | [Click here to download mp4 file]( )
