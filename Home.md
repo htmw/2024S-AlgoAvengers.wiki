@@ -164,9 +164,9 @@ width="90"><br />Git</td>
 [State Diagram](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/State_diagram_EcoScan.png) <br>
 [Class Diagram](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Class_Diagram_EcoScan.png) 
 
-### **Burn Down Charts**
+### **Burn Down Charts and Tasks Completed**
 [Burndown Chart for Sprint2](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Burn%20Down%20chart%20for%20Sprint%202.jpg) <br>
-[Burndown Chart for Sprint3](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Burndown_Sprint3.jpg)
+[Burndown Chart for Sprint3](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Burndown_Sprint3.jpg) | [Task Completed](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Task_Completed.png)
 
 ## Additional Project Artifacts
 
