@@ -161,7 +161,7 @@ width="90"><br />Git</td>
 [Conceptual Diagram](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Conceptual%20diagram.jpg) <br>
 [Sequence Diagram](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/EcoScan%20Sequence%20diagram.png) <br>
 [ERD Diagram](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/ERD_EcoScan.png) <br>
-[State Diagram](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/State_diagram_EcoScan.pn) <br>
+[State Diagram](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/State_diagram_EcoScan.png) <br>
 [Class Diagram](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Class_Diagram_EcoScan.png) 
 
 ### **Burn Down Charts**
