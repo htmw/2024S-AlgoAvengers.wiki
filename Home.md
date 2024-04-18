@@ -197,3 +197,5 @@ Sprint 3
 ### Application Test Cases
  [Test Cases as pdf](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/Test%20Cases%20Sprint3.pdf) | [Download Application Test Cases as Excel Workbook](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/Test%20Cases%20for%20ECOSCAN%20(3).xlsx)
 
+### UX Designs 
+[Figma Design Initial](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Conceptual%20diagram.jpg) <br>
