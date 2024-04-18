@@ -199,3 +199,4 @@ Sprint 3
 
 ### UX Designs 
  [Figma Design Initial](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/UXDesign1.png) <br>
+ [Figma Design Login](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/UXDesign2.png) <br>
