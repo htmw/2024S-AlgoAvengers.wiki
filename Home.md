@@ -190,6 +190,7 @@ Sprint 2
 [View Acceptance Criteria as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/acceptance_criteria.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/acceptance_criteria.xlsx)
 
 Sprint 3
+[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/Acceptance%20Criteria%20Sprint%203.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/Acceptance%20Criteria%20Sprint%203.xlsx)
 
 
 
