@@ -178,7 +178,7 @@ width="90"><br />Git</td>
 ### User Stories
 Sprint 2
 
-[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/user%20stories.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/User%20stories.xlsx)
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/user%20stories.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/User%20stories_sprint2.xlsx)
 
 Sprint 3
 
