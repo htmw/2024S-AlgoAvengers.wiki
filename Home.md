@@ -196,7 +196,7 @@ Sprint 3
 
 Sprint 4
 
-[View User Stories Spreadsheet as PDF]() | [Download User Stories as Excel Workbook]()
+[View User Stories Spreadsheet as PDF]() | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/User%20stories_sprint4.xlsx)
 
 ### Acceptance Criteria
 Sprint 2
