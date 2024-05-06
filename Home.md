@@ -158,6 +158,7 @@ width="90"><br />Git</td>
 [1. Retrospective youtube Video Sprint 01](https://youtu.be/HP8TA83ikds)
 <br />[2. Retrospective youtube Video Sprint 02](https://youtu.be/T3jQbs4CT5g?si=WecHiAYzww_JjCO6) | [Click here to download mp4 file](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%202/Retrospective%20Sprint%202%20Team%20AlgoAvengers.mp4) <br />
 [3. Retrospective youtube Video Sprint 03](https://youtu.be/TG26q6Aq0Co?si=sg7SSwon3hskAiEZ) | [Click here to download mp4 file](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%203/Retrospective%20Sprint%203%20EcoScan.mp4)<br />
+[4. Retrospective youtube Video Sprint 04](https://youtu.be/tjOPU0gw_Gs) | [Click here to download mp4 file](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%204/Retrospective%20Sprint4%20EcoScan.mp4)<br />
 
 ## Sprint Planning Ceremony
 [Watch Sprint 4 Planning Ceremony](https://youtu.be/7qIHgdS8W3g) | [Click here to download mp4 file](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%204/Sprint%204%20Planning%20Ceremony.mp4)
