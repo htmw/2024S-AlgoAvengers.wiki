@@ -150,7 +150,7 @@ width="90"><br />Git</td>
 [3. Watch Deliverable 3 presentation video]() | [Click here to download mp4 file]()
 <br />3a. [View Deliverable 3 Presentation Slides as PDF]()
 <br />3b. [View Deliverable 3 Presentation slides as power point]()
-<br />3c. [Watch Demo](https://youtu.be/JHux9wG7uYs) | [Click here to download mp4 file]()
+<br />3c. [Watch Demo](https://youtu.be/JHux9wG7uYs) | [Click here to download mp4 file](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%204/Sprint%204%20Demo_.mp4)
 <br />3d. [Source Code for FrontEnd](https://github.com/htmw/2024S-AlgoAvengers/tree/main/Code) 
 <br />3e. [Source code for Backend](https://github.com/htmw/2024S-AlgoAvengers/tree/main/Code)
 
