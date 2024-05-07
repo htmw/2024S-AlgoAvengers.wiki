@@ -177,7 +177,7 @@ width="90"><br />Git</td>
 ### **Burn Down Charts and Tasks Completed**
 [Burndown Chart for Sprint2](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Burn%20Down%20chart%20for%20Sprint%202.jpg) <br>
 [Burndown Chart for Sprint3](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Burndown_Sprint3.jpg) | [Task Completed](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Task_Completed.png) <br>
-[Burndown Chart for Sprint4](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Burndownchart%20Sprint%204.jpg) | [Task Completed]() <br>
+[Burndown Chart for Sprint4](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Burndownchart%20Sprint%204.jpg) | [Task Completed](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%204/Sprint%204%20Jira%20Update.png) <br>
 [Average Burndown Chart](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Diagrams/Average%20Burndown%20chart.jpg) <br>
 
 ## Additional Project Artifacts
