@@ -227,7 +227,7 @@ Sprint 3
 
 Sprint 4
 
- [Test Cases as pdf](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/Test%20Cases%20Sprint3.pdf) | [Download Application Test Cases as Excel Workbook](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/TEST%20CASES%20ECOSCAN-Sprint-04.xlsx)
+ [Test Cases as pdf](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/TEST%20CASES%20FOR%20ECOSCAN-Sprint-04.pdf) | [Download Application Test Cases as Excel Workbook](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/TEST%20CASES%20ECOSCAN-Sprint-04.xlsx)
 
 
 ### UX Designs 
