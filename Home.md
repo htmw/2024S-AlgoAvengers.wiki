@@ -116,7 +116,10 @@ width="90"><br />Git</td>
 </table>
 
 ***
-
+# Ecoscan Final Artifacts
+## Final MVP Demo
+1. [Watch MVP Demo Video](https://youtu.be/JHux9wG7uYs) 
+2. [Download MVP Demo Video](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%204/Sprint%204%20Demo_.mp4)
 ### Technical Paper 
 
 [1. View Technical Paper as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Technical%20Paper/Leaf_Disease_Detection_System_Using_CNN_and_Image_Processing.pdf)
@@ -147,7 +150,7 @@ width="90"><br />Git</td>
 <br />3e. [Source code for Backend](https://github.com/htmw/2024S-AlgoAvengers/tree/main/Code)
 
 ### Sprint-4
-[4. Watch Deliverable 4 presentation video](https://www.youtube.com/watch?v=MZSBojcc4x4&ab_channel=omkargurav) | [Click here to download mp4 file](https://drive.google.com/file/d/11hgA1fRE-tRbSPbV8Mheunc2EG5TQWNN/view?usp=sharing)
+4.[Watch Deliverable 4 presentation video](https://www.youtube.com/watch?v=MZSBojcc4x4&ab_channel=omkargurav) | [Click here to download mp4 file](https://drive.google.com/file/d/11hgA1fRE-tRbSPbV8Mheunc2EG5TQWNN/view?usp=sharing)
 <br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%204/EcoScan_Sprint_4_Final.pdf)
 <br />4b. [View Deliverable 4 Presentation slides as power point](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%204/EcoScan_Sprint_4_Final.pptx)
 <br />4c. [Watch Demo](https://youtu.be/JHux9wG7uYs) | [Click here to download mp4 file](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%204/Sprint%204%20Demo_.mp4)
