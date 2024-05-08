@@ -122,8 +122,7 @@ width="90"><br />Git</td>
 2. [Download MVP Demo Video](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%204/Sprint%204%20Demo_.mp4)
 ## Application Manuals
 ### Installation Manual
-1. [View Installation Manual as PDF]()
-2. [Download Installation Manual as Word Document]()
+1. [View Installation Manual as PDF](https://github.com/htmw/2024S-AlgoAvengers/tree/main/Deployment%20Manual)
 ### API Documentation
 1. [View API Documentation as PDF]()
 2. [Download API Documentation as Word Document]()
