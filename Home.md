@@ -120,11 +120,16 @@ width="90"><br />Git</td>
 ## Final MVP Demo
 1. [Watch MVP Demo Video](https://youtu.be/JHux9wG7uYs) 
 2. [Download MVP Demo Video](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%204/Sprint%204%20Demo_.mp4)
-### Technical Paper 
-
-[1. View Technical Paper as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Technical%20Paper/Leaf_Disease_Detection_System_Using_CNN_and_Image_Processing.pdf)
-
-[2. View Technical Paper as Word Document](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Technical%20Paper)
+## Application Manuals
+### Installation Manual
+1. [View Installation Manual as PDF]()
+2. [Download Installation Manual as Word Document]()
+### API Documentation
+1. [View API Documentation as PDF]()
+2. [Download API Documentation as Word Document]()
+### Ecoscan Technical Paper 
+1. [View Technical Paper as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Technical%20Paper/Leaf_Disease_Detection_System_Using_CNN_and_Image_Processing.pdf)
+2. [View Technical Paper as Word Document](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Technical%20Paper)
 
 ***
 # CS691 - Spring 2024 Deliverables
