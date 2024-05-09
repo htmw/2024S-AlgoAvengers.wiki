@@ -124,7 +124,7 @@ width="90"><br />Git</td>
 ### Installation Manual
 1. [View Installation Manual as PDF](https://github.com/htmw/2024S-AlgoAvengers/tree/main/Deployment%20Manual)
 ### Ecoscan Technical Paper 
-1. [View Technical Paper as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Technical%20Paper/Leaf_Disease_Detection_System_Using_CNN_and_Image_Processing.pdf)
+1. [View Technical Paper as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Technical%20Paper/Technical%20Paper.pdf)
 2. [View Technical Paper as Word Document](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Technical%20Paper)
 
 ***
