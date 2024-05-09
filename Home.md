@@ -134,19 +134,19 @@ width="90"><br />Git</td>
 # CS691 - Spring 2024 Deliverables
 ## Presentation (Sprint Reviews)
 ### Sprint-1
-[1. Watch Deliverable 1 presentation video](https://www.youtube.com/watch?v=lAF9GYzJ0Pg) | [Click here to download mp4 file](https://github.com/Aishu2612/Deliverables1/blob/main/ECOSCAN%20-%20Plant%20Disease%20Detection%20System%20_%20Team_%20AlgoAvengers%20_%20Deliverable%201%20Capstone%20Project%20-%20compressed.mp4) 
+1. [Watch Deliverable 1 presentation video](https://www.youtube.com/watch?v=lAF9GYzJ0Pg) | [Click here to download mp4 file](https://github.com/Aishu2612/Deliverables1/blob/main/ECOSCAN%20-%20Plant%20Disease%20Detection%20System%20_%20Team_%20AlgoAvengers%20_%20Deliverable%201%20Capstone%20Project%20-%20compressed.mp4) 
 <br />1a. [Deliverable 1 Presentation slides as power point](https://github.com/Aishu2612/Deliverables1/blob/main/Deliverable1%20(2).pptx)
 <br />1b. [Deliverable 1 as pdf](https://github.com/Aishu2612/Deliverables1/blob/main/Deliverable1.pdf)
 
 ### Sprint-2
-[2. Watch Deliverable 2 presentation video](https://youtu.be/NVx1GrgXhu0) | [Click here to download mp4 file](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%202/Sprint%202%20Presentation.mp4)
+2. [Watch Deliverable 2 presentation video](https://youtu.be/NVx1GrgXhu0) | [Click here to download mp4 file](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%202/Sprint%202%20Presentation.mp4)
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/EcoScan_Sprint_2%20_PPT.pdf)
 <br />2b. [View Deliverable 2 Presentation slides as power point](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/EcoScan_Sprint_2%20_PPT.pptx)
 <br />2c. [Watch Demo 1](https://youtu.be/pYoDGH3Zs54?si=kTdunMSsLytsE-a0) | [Click here to download mp4 file](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%202/Demo%20Sprint%202%20Team%20AlgoAvengers.mp4)
 <br />2d. [Source Code for FrontEnd](https://github.com/htmw/2024S-AlgoAvengers/tree/main/ECOSCAN)
 
 ### Sprint-3
-[3. Watch Deliverable 3 presentation video](https://youtu.be/LhEzNYMa-WI?si=69N8GGIyzEAMUZL0 ) | [Click here to download mp4 file](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%203/EcoScan%20Sprint%203%20Presentation.mp4)
+3. [Watch Deliverable 3 presentation video](https://youtu.be/LhEzNYMa-WI?si=69N8GGIyzEAMUZL0 ) | [Click here to download mp4 file](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%203/EcoScan%20Sprint%203%20Presentation.mp4)
 <br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%203/EcoScan_Sprint_3%20PPT.pdf)
 <br />3b. [View Deliverable 3 Presentation slides as power point](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%203/EcoScan_Sprint_3.pptx)
 <br />3c. [Watch Demo]( https://youtu.be/4uYhFT_HTU4) | [Click here to download mp4 file](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%203/demo-Sprint3.mp4 )
