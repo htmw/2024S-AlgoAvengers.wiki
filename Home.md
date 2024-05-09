@@ -158,8 +158,8 @@ width="90"><br />Git</td>
 <br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%204/EcoScan_Sprint_4_Final.pdf)
 <br />4b. [View Deliverable 4 Presentation slides as power point](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%204/EcoScan_Sprint_4_Final.pptx)
 <br />4c. [Watch Demo](https://youtu.be/JHux9wG7uYs) | [Click here to download mp4 file](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%204/Sprint%204%20Demo_.mp4)
-<br />4d. [Source Code for FrontEnd](https://github.com/htmw/2024S-AlgoAvengers/tree/main/Code) 
-<br />4e. [Source code for Backend](https://github.com/htmw/2024S-AlgoAvengers/tree/main/Code)
+<br />4d. [Source Code for FrontEnd](https://github.com/htmw/2024S-AlgoAvengers/tree/main/ECOSCAN) 
+<br />4e. [Source code for Backend](https://github.com/htmw/2024S-AlgoAvengers/tree/main/ECOSCAN)
 
 ## Retrospectives
 [1. Retrospective youtube Video Sprint 01](https://youtu.be/HP8TA83ikds)
