@@ -64,9 +64,11 @@ Regulatory Environment: Compliance with agricultural and environmental regulatio
 
 # Project Design
 
-<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%202/Home.png" width="600" height="250"><br>
-<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%202/Home2.png" width="600" height="250"><br>
-<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%202/home3.png" width="600" height="250"><br>
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Home%201.png" width="600" height="250"><br>
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Home%202.png" width="600" height="250"><br>
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Login%20Page.png" width="600" height="250"><br>
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Login%20Page.png" width="600" height="250"><br>
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Login%20Page.png" width="600" height="250"><br>
 <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%202/Disease%20detection%20Page.png" width="600" height="250"><br>
 
 
