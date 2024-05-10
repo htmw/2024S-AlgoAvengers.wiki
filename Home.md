@@ -25,10 +25,10 @@
 <br>Rudra Chobe<br><br>Scrum Master / Developer<br>
 </td> 
     <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/OmkarG.JPG" width="200"><br>Omkar Gurav<br><br>Developer<br>
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/OmkarG.JPG" width="200"><br>Omkar Gurav<br><br>Full Stack Developer<br>
 </td>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Shriya.jpeg" width="200"><br>Shriya Haral<br><br> Developer <br>
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Shriya.jpeg" width="200"><br>Shriya Haral<br><br>ML Developer <br>
 </td>
     <td align="center" valign="center">
 <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Ritika.jpeg" width="200"><br>Ritika Chougala<br><br> Developer <br>
