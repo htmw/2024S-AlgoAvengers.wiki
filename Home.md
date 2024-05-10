@@ -64,12 +64,14 @@ Regulatory Environment: Compliance with agricultural and environmental regulatio
 
 # Project Design
 
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Login%20Page.png" width="600" height="250"><br>
 <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Home%201.png" width="600" height="250"><br>
 <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Home%202.png" width="600" height="250"><br>
-<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Login%20Page.png" width="600" height="250"><br>
-<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Login%20Page.png" width="600" height="250"><br>
-<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Login%20Page.png" width="600" height="250"><br>
-<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%202/Disease%20detection%20Page.png" width="600" height="250"><br>
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Soil.png" width="600" height="250"><br>
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/History.png" width="600" height="250"><br>
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Disease%20Detection.png" width="600" height="250"><br>
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/About%20Page.png" width="600" height="250"><br>
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Weather.png" width="600" height="250"><br>
 
 
 
