@@ -228,7 +228,7 @@ Sprint 4
 
 Sprint 2
 
- [Test Cases as pdf](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/Test%20Cases%20Sprint3.pdf) | [Download Application Test Cases as Excel Workbook](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/Test%20Cases%20for%20ECOSCAN%20(3).xlsx)
+ [Test Cases as pdf](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/Test%20Cases%20(2).pdf) | [Download Application Test Cases as Excel Workbook](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/Test%20Cases%20for%20ECOSCAN%20(2).xlsx)
 
 Sprint 3
 
