@@ -125,10 +125,10 @@ width="90"><br />Git</td>
 1. [Watch MVP Demo Video](https://youtu.be/JHux9wG7uYs) 
 2. [Download MVP Demo Video](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Sprint%204/Sprint%204%20Demo_.mp4)
 ## Application Manuals
-### Installation Manual
- [View Installation Manual as PDF](https://github.com/htmw/2024S-AlgoAvengers/tree/main/Deployment%20Manual)
+### Installation Manual 
+ [View Installation Manual as PDF](https://github.com/htmw/2024S-AlgoAvengers/tree/main/Deployment%20Manual) | [View Installation Manual as Word](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/Deployment%20Manual%20.docx)
 ### User Manual
-[View User Manual as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/User%20Manual-EcoSCAN.pdf) | [Download User Manual as Word Document](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/User%20Manual.docx)
+[View API Manual as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/User%20Manual-EcoSCAN.pdf) | [Download API Manual as Word Document](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Project%20Docs/User%20Manual.docx)
 ### Ecoscan Technical Paper 
 [View Technical Paper as PDF](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Technical%20Paper/Technical%20Paper.pdf) | [View Technical Paper as Word Document](https://github.com/htmw/2024S-AlgoAvengers/blob/main/Technical%20Paper)
 
