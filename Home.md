@@ -39,7 +39,7 @@
 <img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Lokesh.jpeg" width="200"><br>Lokeshwar Anchuri<br><br> Developer <br>
 </td>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/NiyatiG.jpeg" width="200"><br>Niyati Ghagada<br><br> Developer <br>
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/NiyatiG.jpeg" width="200"><br>Niyati Ghagada<br><br> Front-End Engineer <br>
 </td>
     <td align="center" valign="center">
 <img src="https://github.com/Aishu2612/TeamMembers-AA/blob/main/Aish.jpeg" width="200"><br>Uma Maheshwari Addala <br><br> Developer | Tester<br>
