@@ -21,7 +21,7 @@
 <table border="0" cellspacing="0" cellpadding="0" role="table">
   <tbody><tr>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Rudra.jpeg" width="200">
+<img src="https://github.com/htmw/2024S-AlgoAvengers/blob/main/Photos/Rudra1.jpeg" width="200">
 <br>Rudra Chobe<br><br>Scrum Master / Developer<br>
 </td> 
     <td align="center" valign="center">
